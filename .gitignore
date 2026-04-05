@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VS Code / IDE Settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# HuggingFace & Machine Learning Checkpoints
+whisper-finetuned-*/
+checkpoint-*/
+results/
+runs/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.h5
+
+# Large Datasets & Media Files
+# (We ignore audio and massive tensor arrays so we don't hit GitHub's size limits)
+*.wav
+*.flac
+*.mp3
+data/processed/
+data/raw/
+data/.cache/
+*.arrow
+
+# Large CSVs (Uncomment if you don't want to push the 177k words dataset)
+# *.csv
+
+# Python packaging/distribution
+build/
+dist/
+*.egg-info/
+.eggs/
